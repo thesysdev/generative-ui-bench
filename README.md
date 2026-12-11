@@ -118,6 +118,27 @@ is one folder under `protocols/` exposing a system prompt and an
 | `raw/` | Every scored model output, verbatim. |
 | `results/` | Scored verdicts per model, one row per run. |
 
+## License
+
+The benchmark code and its documentation are available under the
+[MIT License](LICENSE). The [benchmark dataset](LICENSE-DATA.md) is available
+under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+You may publish results from your own benchmark runs in reports and papers.
+Please cite the benchmark. If you share the dataset or an adaptation, follow
+the terms of CC BY 4.0.
+
+## Citation
+
+```bibtex
+@misc{thesys2026generativeuibench,
+  author       = {{Thesys Engineering Team}},
+  title        = {{Generative UI Reliability Benchmark}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/thesysdev/generative-ui-bench}}
+}
+```
+
 ## Notes
 
 - Empty responses score as blanks. Failed API calls are retried at
